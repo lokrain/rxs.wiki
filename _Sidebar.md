@@ -1,0 +1,26 @@
+# rxs Wiki
+
+- [[Home]]
+- **Concepts**
+  - [[Principles]]
+  - [[Architecture]]
+  - [[Core Concepts]]
+  - [[Concurrency & Backpressure]]
+  - [[Operators & Subjects]]
+- **Reference**
+  - [[Error Model]]
+  - [[no_std & Tiers]]
+  - [[Async Interop]]
+  - [[Performance Guide]]
+  - [[Security & Safety]]
+  - [[Versioning & Stability]]
+  - [[Glossary]]
+  - [[FAQ]]
+- **Process**
+  - [[Contributing]]
+  - [[Testing & QA]]
+  - [[ADR Index]]
+  - [[Roadmap]]
+- **Templates**
+  - [[Templates/ADR]]
+  - [[Templates/RFC]]
