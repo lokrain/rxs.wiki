@@ -1,5 +1,3 @@
-# Concurrency & Backpressure
-
 ## Backpressure (Permits)
 - Downstream requests N → upstream decrements per emission.
 - **Policies**: `BufferBounded(n)`, `DropOldest`, `DropLatest`, `Throttle`, `Sample`, `Window`.
