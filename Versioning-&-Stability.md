@@ -1,0 +1,3 @@
+- SemVer: trait changes are MAJOR; behavior changes documented & (when possible) feature-gated.
+- Deprecation: two-minor grace + migration notes.
+- Stability tiers: `rxs-core` highest stability; experimental crates live under `rxs-labs/*`.
