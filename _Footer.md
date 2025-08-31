@@ -1,3 +1,2 @@
----
-© 2025 rxs — Reactive Systems in Rust  
+© 2025 Dimitar Isusov — Reactive Systems in Rust  
 Built with 🦀 Rust · Determinism over drama
