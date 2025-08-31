@@ -1,4 +1,3 @@
-# ADR-0001 — Backpressure via Permits
 **Status:** Proposed
 
 ## Context
