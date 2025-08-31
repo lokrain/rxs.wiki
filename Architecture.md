@@ -1,5 +1,3 @@
-# Architecture
-
 ## Layering
 - **rxs-core** — traits: `Observable`, `Observer`, `Subscription`; demand permits; scheduler traits; **no_std**.
 - **rxs-alloc** (opt) — bounded queues, replay caches.
