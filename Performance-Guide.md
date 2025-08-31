@@ -1,0 +1,6 @@
+- Inline hot-paths judiciously.
+- Prefer stack; small-buffer optimizations behind `alloc`.
+- Bounded ring buffers; cache-line padding to dodge false sharing.
+- Batch up to `min(permits, batch_max)` per tick.
+- Hot loops: predictable cancel/error checks.
+- Bench: criterion + flamegraphs; track throughput & pXX latency.
