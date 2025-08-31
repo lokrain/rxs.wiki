@@ -1,0 +1,5 @@
+- Panic only for invariant violations.
+- `forbid(unsafe_code)` in core (isolate & justify if ever needed).
+- Bounded buffers everywhere; configurable global caps in std layer.
+- DoS guards: unbounded requires explicit opt-in & audits.
+- Supply chain: cargo-deny, cargo-audit, pinned MSRV.
