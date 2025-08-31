@@ -1,5 +1,3 @@
-# Core Concepts
-
 - **Observable** — a recipe for a (possibly finite) sequence: items → (error|complete).
 - **Observer** — receives `next / error / complete`.
 - **Subscription** — RAII cancel handle; idempotent.
