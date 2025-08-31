@@ -1,5 +1,3 @@
-# Operators & Subjects
-
 ## Core Operators
 - Creation: `just`, `empty`, `error`, `from_iter`, `defer`
 - Transform: `map`, `filter`, `scan`, `flat_map`(bounded), `concat_map`
