@@ -1,5 +1,3 @@
-# Principles
-
 - **Determinism by Default** — same inputs → same outputs, including scheduling and cancellation.
 - **Zero-Cost Abstractions** — no hidden allocations unless explicit.
 - **no_std-first** — core works without `std`.
