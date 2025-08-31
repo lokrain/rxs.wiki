@@ -1,30 +1,17 @@
- # Reactive Systems in Rust (rxs)
+# Reactive Systems in Rust (rxs)
 
-Welcome to the **rxs** wiki — the authoritative, no_std-first, backpressure-centered reactive toolkit.
+Welcome to the **rxs** wiki.
 
-## Start here
-- [[Principles]]
-- [[Architecture]]
-- [[Core Concepts]]
-- [[Concurrency & Backpressure]]
-- [[Operators & Subjects]]
-- [[Testing & QA]]
+This is the knowledge base for our reactive system in Rust — a no_std-first, zero-cost abstraction library designed for deterministic, backpressure-aware streams.
 
-## Reference
-- [[Error Model]]
-- [[no_std & Tiers]]
-- [[Async Interop]]
-- [[Performance Guide]]
-- [[Security & Safety]]
-- [[Versioning & Stability]]
-- [[Glossary]]
-- [[FAQ]]
-
-## Process
-- [[Contributing]]
-- [[ADR Index]]
-- [[Roadmap]]
+## What you’ll find here
+- Core principles and architecture
+- Key abstractions: Observable, Observer, Subscription, Demand
+- Operator catalog and subject taxonomy
+- Concurrency & backpressure semantics
+- Testing, QA, and performance practices
+- ADRs and roadmap for future evolution
 
 ---
 
-> This wiki tracks all contracts, decisions, and design notes for the rxs ecosystem.
+See the sidebar for navigation to all topics.
