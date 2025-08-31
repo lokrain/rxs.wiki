@@ -25,3 +25,4 @@ pub trait Observable<Item, Err> {
     type Sub: Subscription;
     fn subscribe<O: Observer<Item, Err>>(self, observer: O, demand: Demand) -> Self::Sub;
 }
+```
