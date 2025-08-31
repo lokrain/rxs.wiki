@@ -1,5 +1,3 @@
-# Error Model
-
 ## Libraries
 - Prefer typed error enums; avoid panics for recoverable cases.
 - Constructors & pull-style APIs return `Result`.
