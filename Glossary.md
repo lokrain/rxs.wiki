@@ -1,0 +1,4 @@
+- **Permit** — unit of demand authorizing one emission.
+- **Cold/Hot** — per-subscriber vs shared emission.
+- **Virtual Time** — simulated clock for deterministic tests.
+- **Subject** — both an Observer and an Observable.
